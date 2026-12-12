@@ -43,9 +43,8 @@ defaults and aren't stored here.
 
 - Ipsum's `style.css` wins over plain selectors in Additional CSS. Use more specific
   selectors (for example `html body …`) for overrides.
-- The 404 template shows an image from the Twenty Twenty-Five theme folder
-  (`/wp-content/themes/twentytwentyfive/assets/images/404-image.webp`). If that theme
-  is deleted, the image breaks: upload a replacement and change the URL.
+- The 404 template's image (the totara tree from Twenty Twenty-Five) is in the media
+  library as media 16942, so it no longer depends on any theme.
 - Plugins the design depends on: Polylang (language switcher block) and WPCode Lite
   (snippet).
 
