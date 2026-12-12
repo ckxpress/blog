@@ -1,0 +1,15 @@
+/* Generated copy of styles.css in global-styles.json (Site Editor > Styles > Additional CSS). Edit global-styles.json, not this file. */
+
+/* Header menu: keep each label on one line. Chinese labels otherwise break between characters (作/品) when the menu is narrow. */
+header .wp-block-navigation-item__label { white-space: nowrap; }
+
+/* Keep the Twenty Twenty-Five look under Ipsum (switched 2026-12). */
+html body a, html body u, html body ins, html body span[style*="text-decoration"] { text-decoration-style: solid !important; }
+.single::before { content: none !important; display: none !important; }
+html body .wp-site-blocks { display: block; min-height: 0; }
+.wp-site-blocks > footer.wp-block-template-part { margin-block-start: var(--wp--style--block-gap); }
+.wp-block-latest-posts .wp-block-latest-posts__post-date { font-size: .8125em; }
+:where(.wp-site-blocks *:focus) { outline-width: 2px; outline-style: solid; }
+.wp-block-navigation .wp-block-navigation-submenu .wp-block-navigation-item:not(:last-child) { margin-bottom: 3px; }
+.wp-block-navigation .wp-block-navigation-item .wp-block-navigation-item__content { outline-offset: 4px; }
+.wp-block-navigation .wp-block-navigation-item ul.wp-block-navigation__submenu-container .wp-block-navigation-item__content { outline-offset: 0; }
