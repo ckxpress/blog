@@ -1,0 +1,20 @@
+# Never commit WordPress secrets, data or uploads: this repo is public.
+wp-config.php
+wp-config-*.php
+.env
+.env.*
+*.sql
+*.sql.gz
+*.sqlite
+*.wpress
+*.bak
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+backups/
+backup/
+uploads/
+wp-content/uploads/
+*.log
+.DS_Store
