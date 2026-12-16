@@ -22,6 +22,7 @@ repo is public, and the root `.gitignore` blocks them.
 | `theme/ipsum/parts/header.html`, `footer.html` | Customized template parts | Editor → Patterns → Template parts |
 | `navigation/<id>-<name>.html` | Block navigation menus, by post ID | Editor → Navigation |
 | `snippets/disable-self-pingbacks.php` | WPCode Lite snippet that stops self pingbacks | Code Snippets |
+| `images/ckxpress-og-2026.jpg` | Default social share image (1200×630, the four book covers), used as the site's `og:image` | Media library, media 16616 (`/wp-content/uploads/2026/12/ckxpress-og-2026.jpg`) |
 
 Ipsum's other templates (`*-sidebar`) and parts (`footer-wide`, `header-collapsed`,
 `header-sticky`, `sidebar`, `search-bar`, `navigation-overlay`) are unedited theme
